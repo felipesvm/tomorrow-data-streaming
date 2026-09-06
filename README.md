@@ -159,6 +159,4 @@ LIMIT 10;
 - [ ] Documentar o schema completo das tabelas raw e gold
 - [ ] Dashboard (QuickSight) sobre os dados do Athena
 
-## 📄 Licença
 
-A definir.
