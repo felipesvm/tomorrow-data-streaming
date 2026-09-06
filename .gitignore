@@ -1,0 +1,17 @@
+# Builds locais / artefatos de deploy
+.build/
+dist/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Segredos
+.env
+
+# SO / editores
+.DS_Store
+.vscode/
